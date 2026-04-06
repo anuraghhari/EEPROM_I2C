@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_full_i2c_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_full_i2c" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="250,615.403 ns"></ZoomStartTime>
+      <ZoomEndTime time="253,321.404 ns"></ZoomEndTime>
+      <Cursor1Time time="252,295.000 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="93"></NameColumnWidth>
+      <ValueColumnWidth column_width="76"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="12" />
+   <wvobject type="logic" fp_name="/tb_full_i2c/clk_in1">
+      <obj_property name="ElementShortName">clk_in1</obj_property>
+      <obj_property name="ObjectShortName">clk_in1</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_full_i2c/rst">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_full_i2c/i2c_scl">
+      <obj_property name="ElementShortName">i2c_scl</obj_property>
+      <obj_property name="ObjectShortName">i2c_scl</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_full_i2c/i2c_sda">
+      <obj_property name="ElementShortName">i2c_sda</obj_property>
+      <obj_property name="ObjectShortName">i2c_sda</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_full_i2c/sda_oe">
+      <obj_property name="ElementShortName">sda_oe</obj_property>
+      <obj_property name="ObjectShortName">sda_oe</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_full_i2c/u_eeprom_contr/u_i2c_controller/add_read">
+      <obj_property name="ElementShortName">add_read</obj_property>
+      <obj_property name="ObjectShortName">add_read</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_full_i2c/u_eeprom_contr/u_i2c_controller/addr">
+      <obj_property name="ElementShortName">addr[16:0]</obj_property>
+      <obj_property name="ObjectShortName">addr[16:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_full_i2c/u_eeprom_contr/u_i2c_controller/w_DATA">
+      <obj_property name="ElementShortName">w_DATA[7:0]</obj_property>
+      <obj_property name="ObjectShortName">w_DATA[7:0]</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_full_i2c/u_eeprom_contr/u_i2c_controller/len">
+      <obj_property name="ElementShortName">len[6:0]</obj_property>
+      <obj_property name="ObjectShortName">len[6:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_full_i2c/u_eeprom_contr/u_i2c_controller/status_flg">
+      <obj_property name="ElementShortName">status_flg</obj_property>
+      <obj_property name="ObjectShortName">status_flg</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_full_i2c/u_eeprom_contr/u_i2c_controller/state">
+      <obj_property name="ElementShortName">state[3:0]</obj_property>
+      <obj_property name="ObjectShortName">state[3:0]</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_full_i2c/u_eeprom_contr/state">
+      <obj_property name="ElementShortName">state</obj_property>
+      <obj_property name="ObjectShortName">state</obj_property>
+   </wvobject>
+</wave_config>

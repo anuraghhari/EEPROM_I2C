@@ -1,0 +1,4 @@
+Running: xsim.dir/tb_full_i2c_behav/xsimk -simmode gui -wdb tb_full_i2c_behav.wdb -simrunnum 0 -socket 34777
+Design successfully loaded
+Design Loading Memory Usage: 180360 KB (Peak: 180416 KB)
+Design Loading CPU Usage: 770 ms
